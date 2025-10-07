@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agro Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>🌾 Agro Weather Dashboard</header>
+
+  <main id="main">
+    <div id="map"></div>
+    <div id="data">Click anywhere on the map 🌍</div>
+    <div id="loader">Fetching NASA data...</div>
+  </main>
+
+  <nav>
+    <button onclick="showScreen('map')" class="active">🗺️</button>
+    <button onclick="showScreen('search')">🔍</button>
+    <button onclick="showScreen('photo')">📸</button>
+    <button onclick="showScreen('history')">📋</button>
+    <button onclick="showScreen('profile')">👤</button>
+  </nav>
+
+  <section id="search" class="hidden">
+    <h2>🔍 Search</h2>
+    <input type="text" placeholder="Search field..." />
+  </section>
+
+  <section id="photo" class="hidden">
+    <h2>📸 Camera</h2>
+    <p>Feature coming soon...</p>
+  </section>
+
+  <section id="history" class="hidden">
+    <h2>📋 Field History</h2>
+    <ul id="saved"></ul>
+  </section>
+
+  <section id="profile" class="hidden">
+    <h2>👤 Profile</h2>
+    <ul>
+      <li>Settings</li>
+      <li>Notifications</li>
+      <li>Database</li>
+      <li>Region</li>
+      <li>Field</li>
+    </ul>
+  </section>
+
+  <script src="script.js"></script>
+  <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyD8vaCeIXwiNEYoWatCOcAbEATWwkEBmHM&callback=initMap"></script>
+</body>
+</html>
